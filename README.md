@@ -1,5 +1,5 @@
 <div align="center">
-### Développeur full-stack & entrepreneur · Full-stack developer & entrepreneur
+Développeur full-stack & entrepreneur · Full-stack developer & entrepreneur
  
 Québec, Canada &nbsp;|&nbsp; Français · English · Deutsch
  
