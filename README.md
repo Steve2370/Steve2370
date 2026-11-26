@@ -7,6 +7,7 @@ Québec, Canada &nbsp;|&nbsp; Français · English · Deutsch
 <a href="https://laughtube.ca"><img src="https://img.shields.io/badge/LaughTube-laughtube.ca-CC0000?style=for-the-badge" alt="LaughTube" /></a>
 <a href="https://soldierkey.com"><img src="https://img.shields.io/badge/Soldier-soldierkey.com-1e3a5f?style=for-the-badge" alt="Soldier" /></a>
 <a href="https://equitab.ca"><img src="https://img.shields.io/badge/Equitab-equitab.ca-0d9488?style=for-the-badge" alt="Equitab" /></a>
+<a href="https://monkadran.com"><img src="https://img.shields.io/badge/Kadran-monkadran.com-0d9488?style=for-the-badge" alt="Kadran Pointage" /></a>
 
 <br />
 
